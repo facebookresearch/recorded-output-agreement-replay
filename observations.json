@@ -1,0 +1,14 @@
+{
+  "collection_a": {
+    "all_matching_episodes": 26765,
+    "compared": 120704,
+    "known_episodes": 32184,
+    "matching": 112326
+  },
+  "collection_b": {
+    "all_matching_episodes": 26042,
+    "compared": 197269,
+    "known_episodes": 39225,
+    "matching": 162003
+  }
+}
